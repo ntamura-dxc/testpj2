@@ -1,0 +1,19 @@
+
+version: 2
+
+models:
+  - name: accident_weather_analysis
+    description: "日付×天気×事故件数の相関分析用フラットテーブル"
+    columns:
+      - name: date
+        description: "日付（フォーマット済）"
+        data_tests:
+          - not_null
+      - name: weather
+        description: "天気区分"
+        data_tests:
+          - not_null
+      - name: num_accidents
+        description: "該当条件下での交通事故件数"
+        data_tests:
+          - not_null

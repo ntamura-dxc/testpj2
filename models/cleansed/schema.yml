@@ -1,0 +1,8 @@
+version: 2
+models:
+- name: traffic_accident_info_cleansed
+  description: クレンジング済（全列trim+CAST済、全列空行を除外）
+  columns: []
+- name: yokohama_weather_info_cleansed
+  description: クレンジング済（全列trim+CAST済、全列空行を除外）
+  columns: []
